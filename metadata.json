@@ -1,0 +1,6 @@
+{
+  "name": "GFX Books",
+  "description": "Premium landing page by ArrizalGFX for 'Cara Cepat Kaya!' ebook with automatic local e-wallet payments, instant download system, email marketing integration, real-time analytics dashboard, and a Gemini-powered customer assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
